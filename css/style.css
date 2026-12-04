@@ -1,0 +1,131 @@
+/* Paper Light, kept simple. Fraunces headings, Newsreader body,
+   gold / silver / bronze accents. Per-site accent via --accent. */
+:root {
+  --paper: #faf9f6;
+  --ink: #1c1a17;
+  --muted: #6b655c;
+  --gold: #c8a24a;
+  --silver: #8a8f98;
+  --bronze: #a97142;
+  --line: #e5ded2;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Newsreader", Georgia, "Times New Roman", serif;
+  font-size: 1.15rem;
+  line-height: 1.7;
+}
+
+main, .site-header, .site-footer {
+  max-width: 38rem;
+  margin: 0 auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+.site-header {
+  padding-top: 2.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--line);
+  text-align: center;
+}
+
+.site-title {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.9rem;
+  font-weight: 700;
+  margin: 0;
+}
+.site-title a { color: var(--ink); text-decoration: none; }
+
+.site-tagline {
+  color: var(--muted);
+  font-style: italic;
+  margin: 0.25rem 0 1rem;
+}
+
+.site-nav { font-size: 1rem; }
+.site-nav a {
+  color: var(--ink);
+  margin: 0 0.6rem;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+.site-nav a:hover { border-bottom-color: var(--accent, var(--gold)); }
+
+main { padding-top: 2rem; padding-bottom: 2rem; }
+
+h1, h2, h3 {
+  font-family: "Fraunces", Georgia, serif;
+  line-height: 1.25;
+}
+h1 { font-size: 2rem; margin: 0 0 0.5rem; }
+h2 { font-size: 1.45rem; margin: 2rem 0 0.5rem; }
+
+a { color: var(--accent, var(--gold)); }
+a:hover { color: var(--ink); }
+
+p { margin: 0 0 1.1rem; }
+
+.post-date { color: var(--muted); font-size: 1rem; }
+
+/* First letter of a post, gold like the main site. */
+.post > p:first-of-type::first-letter,
+.post header + p::first-letter {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 2.6em;
+  font-weight: 700;
+  color: var(--gold);
+  float: left;
+  line-height: 0.85;
+  padding-right: 0.12em;
+}
+
+.post-list { list-style: none; padding: 0; }
+.post-list li { margin-bottom: 1.6rem; }
+.post-list a {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: none;
+}
+.post-list a:hover { color: var(--accent, var(--gold)); }
+.post-list time { display: block; color: var(--muted); font-size: 0.95rem; }
+
+.spoiler-warning {
+  border: 1px solid var(--bronze);
+  border-left: 4px solid var(--bronze);
+  background: #fdf6ee;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.5rem;
+  font-size: 1.05rem;
+}
+
+.gloss { color: var(--muted); font-style: italic; }
+
+/* Bible quotes, gold like the main site. */
+.verse { color: var(--gold); font-style: italic; }
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 2rem 0;
+}
+
+.back-link { margin-top: 2rem; }
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding-top: 1.25rem;
+  padding-bottom: 2.5rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+  text-align: center;
+}
+.site-footer a { color: var(--muted); }

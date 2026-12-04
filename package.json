@@ -1,0 +1,1 @@
+{"dependencies":{"@11ty/eleventy":"^3.1.8"},"description":"Shared Eleventy template for Jonathan's three free GitHub Pages writing sites (basque-faith, god-in-japanese, stories-through-faith).","name":"three-sites-template","private":true,"scripts":{"build":"eleventy","serve":"eleventy --serve"},"type":"module","version":"1.0.0"}
